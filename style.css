@@ -264,3 +264,7 @@ button {
 button:hover {
     background-color: #172554;
 }
+
+[hidden] {
+    display: none !important;
+}
